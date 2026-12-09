@@ -7,10 +7,9 @@ headers = []
 [functions."*"]
 
 [build]
-publish = "D:\\vam ai agency\\subscription-business\\src\\checkout\\src"
+publish = "D:\\vam ai agency\\subscription-business\\src"
 publishOrigin = "config"
 commandOrigin = "config"
-base = "D:\\vam ai agency\\subscription-business\\src\\checkout"
 command = "echo 'Static site - no build step needed'"
 
 [build.environment]
