@@ -1,0 +1,9 @@
+[build]
+  command = "echo 'Static site - no build step needed'"
+  base = ""
+  publish = "src"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
