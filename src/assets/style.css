@@ -1,0 +1,8 @@
+/* Saffron Kitchen - Custom Styles */
+:root {
+  --primary: #ff6b35;
+  --secondary: #dd2476;
+  --bg-light: #fff0f5;
+  --text-dark: #333;
+  --text-muted: #666;
+}
