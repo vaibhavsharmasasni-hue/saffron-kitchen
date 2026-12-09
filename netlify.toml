@@ -2,5 +2,7 @@
   command = "echo 'Static site - no build step needed'"
   publish = "src"
 
-[redirects]
-  / = /index.html 200
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
