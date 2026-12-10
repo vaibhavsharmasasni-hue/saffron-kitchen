@@ -33,7 +33,7 @@ Middle-class Indian families (2-5 members, working parents) struggle weekly with
 ### Milestone 1: First Genuine Subscription Payment
 - **Goal**: 1 paying customer makes a real payment (not test mode)
 - **Evidence**: Payment receipt, customer onboarding confirmation, first week's delivery
-- **Status**: Pending — ₹0 revenue verified
+- **Status**: **PENDING** — ₹0 verified, no paying customers yet
 
 ### Milestone 2: Customer Renewal (30%+ rate after first month)
 - **Goal**: Customer chooses to renew because the service is worth paying for again
@@ -47,26 +47,21 @@ Middle-class Indian families (2-5 members, working parents) struggle weekly with
 - **Landing page**: index.html — live at https://vaibhavsharmasasni-hue.github.io/saffron-kitchen/
 - **Checkout page**: checkout/ — payment flow prepared with live UPI ID: 6395135270@ptsbi
 - **Week 1 content**: Ready in week-1/ folder (MEAL-PLAN.md, GROCERY_CHECKLIST.md, PREP-GUIDE.md)
-- **Milestone 1**: Pending — first genuine ₹499 subscription with live UPI payment verification
+- **Milestone 1**: **PENDING** — awaiting first household payment
 
 ## How to Reach the First Milestone
 
 1. **Share the checkout link**: https://vaibhavsharmasasni-hue.github.io/saffron-kitchen/checkout/index.html
 2. **Drive targeted traffic** through:
-   - Indian homemaker forums (Facebook groups, WhatsApp communities)
-   - Reddit (r/IndiaStartups, r/Cooking, r/IndianFood)
-   - Personal network — share with friends/acquaintances
+   - Indian homemaker WhatsApp communities (IPF, Saha Parents' Circle, etc.)
+   - Share with friends/acquaintances
 3. **First customer journey**:
    - Visit checkout page
    - Follow UPI payment instructions: Pay ₹499 to UPI ID 6395135270@ptsbi
    - Email hello@saffronkit.dev with UPI transaction ID + subscriber name
    - Receive onboarding email with first week's recipes + grocery checklist
 
-## Next Immediate Action
-Drive the first customer to complete payment via UPI (6395135270@ptsbi) and verify the payment received.
-
-## Contact
-hello@saffronkit.dev
+**Contact**: hello@saffronkit.dev
 
 ## Deployment
 Website deployed to GitHub Pages: https://vaibhavsharmasasni-hue.github.io/saffron-kitchen/
