@@ -26,54 +26,26 @@
         .features-list { margin: 24px 0; }
         .feature { padding: 6px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.9rem; }
         .feature:last-child { border-bottom: none; }
-        .status { padding: 12px; border-radius: 8px; margin: 20px 0; font-size: 0.9rem; }
+        .status { padding: 12px; border-radius: 8px; margin: 20px 0; font-size: 0.9rem; text-align: center; }
         .status.pending { background: #e7f3ff; color: #0c5460; }
         .status.success { background: #d4edda; color: #155724; }
         .status.error { background: #f8d7da; color: #721c24; }
-        .buy-now-btn {
-            width: 100%;
-            padding: 14px;
-            background: linear-gradient(135deg, #ff6b35 0%, #dd2476 100%);
-            color: white;
-            border: none;
-            border-radius: 8px;
-            font-size: 1.1rem;
-            cursor: pointer;
-            font-weight: bold;
-            margin-top: 10px;
-            transition: transform 0.2s;
-        }
-        .buy-now-btn:hover { transform: translateY(-2px); }
-        .buy-now-btn:disabled { opacity: 0.6; transform: none; }
-        .note { font-size: 0.85rem; color: #666; margin-top: 12px; text-align: center; }
-        .price-breakdown { background: white; padding: 20px; border-radius: 8px; margin: 20px 0; }
-        .price-row { display: flex; justify-content: space-between; margin: 8px 0; font-size: 0.9rem; }
-        .test-warning {
-            background: #fff3cd;
-            border: 1px solid #ffe881;
-            border-radius: 8px;
-            padding: 12px;
-            margin: 20px 0;
-            font-size: 0.85rem;
-            color: #856404;
-        }
-        .real-payment-cta {
-            display: block;
-            width: 100%;
-            padding: 14px;
+        .payment-cta {
+            display: inline-block;
+            padding: 14px 24px;
             background: #28a745;
             color: white;
-            text-align: center;
+            text-decoration: none;
             border-radius: 8px;
             font-size: 1rem;
             font-weight: bold;
             margin: 15px 0;
-            text-decoration: none;
+            transition: background 0.2s;
         }
-        .real-payment-cta:hover { background: #218838; }
-        .payment-options { margin: 30px 0; }
-        .option-title { font-weight: bold; margin-bottom: 10px; color: #333; }
-        .option-desc { color: #666; font-size: 0.9rem; margin-bottom: 15px; }
+        .payment-cta:hover { background: #218838; }
+        .note { font-size: 0.85rem; color: #666; margin-top: 12px; text-align: center; }
+        .price-breakdown { background: white; padding: 20px; border-radius: 8px; margin: 20px 0; }
+        .price-row { display: flex; justify-content: space-between; margin: 8px 0; font-size: 0.9rem; }
     </style>
 </head>
 <body>
@@ -100,18 +72,18 @@
                 <div class="price-row"><span>Per day</span><span>₹18</span></div>
             </div>
 
-            <div class="payment-options">
-                <div class="option-title">Pay ₹499 Now</div>
-                <div class="option-desc">
-                    1. UPI: Pay directly via Google Pay, PhonePe, Paytm<br>
-                    2. Bank transfer upon request
-                </div>
-                <a href="upi.html" class="real-payment-cta" style="background: #28a745; padding: 16px;">✅ Pay ₹499 via UPI</a>
+            <div class="payment-cta" onclick="location.href='upi.html'">
+                Pay ₹499 via UPI
             </div>
 
-            <div class="status success" id="payment-status">
-                Live UPI Payment Active — UPI ID: 6395135270@ptsbi
+            <div class="status success">
+                ✅ Live UPI Payment Active — UPI ID: 6395135270@ptsbi
             </div>
+
+            <p class="note">
+                Pay via Google Pay, PhonePe, or Paytm.<br>
+                After payment, email: hello@saffronkit.dev
+            </p>
         </div>
     </div>
 </body>
