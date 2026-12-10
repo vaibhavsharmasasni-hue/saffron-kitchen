@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffron Kitchen — UPI Payment</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f7fa;
+        }
+        .container { max-width: 600px; margin: 40px auto; padding: 20px; text-align: center; }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+        h1 { color: #1a1a1a; font-size: 1.8rem; margin-bottom: 16px; }
+        .upi-id {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #ff6b35;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border: 2px dashed #ff6b35;
+        }
+        .amount { font-size: 2rem; color: #dd2476; margin: 20px 0; }
+        .steps {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .step { margin-bottom: 12px; }
+        .step-number {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background: #ff6b35;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-size: 0.8rem;
+            margin-right: 10px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #ff6b35;
+            text-decoration: none;
+        }
+        .note { color: #666; font-size: 0.9rem; margin-top: 20px; }
+        .test-warning {
+            background: #fff3cd;
+            border: 1px solid #ffe881;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 20px 0;
+            font-size: 0.85rem;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Saffron Kitchen</h1>
+
+        <div class="test-warning">
+            ⚠ This is a PLACEHOLDER page. Enter your live UPI ID to receive ₹499 payments.
+            <br><strong>UPI merchants must complete KYC verification</strong> with their bank.
+        </div>
+
+        <div class="card">
+            <p style="color: #666; font-size: 1rem; margin-bottom: 16px;">
+                Share this UPI ID with subscribers to collect ₹499/month payments:
+            </p>
+
+            <div class="upi-id">
+                YOUR-UPI-ID@upi<br>
+                <small style="font-size: 0.8rem; color: #999;">(Replace with your live UPI ID)</small>
+            </div>
+
+            <div class="amount">₹499/month subscription</div>
+
+            <div class="steps">
+                <h3 style="margin-bottom: 16px;">Payment Instructions:</h3>
+
+                <div class="step">
+                    <span class="step-number">1</span>
+                    Open your UPI app (Google Pay, PhonePe, Paytm, etc.)
+                </div>
+
+                <div class="step">
+                    <span class="step-number">2</span>
+                    Scan QR code or search UPI ID: <code>YOUR-UPI-ID@upi</code>
+                </div>
+
+                <div class="step">
+                    <span class="step-number">3</span>
+                    Enter amount: <strong>₹499</strong>
+                </div>
+
+                <div class="step">
+                    <span class="step-number">4</span>
+                    Add description: <code>SaffronKitchen Subscription</code>
+                </div>
+
+                <div class="step">
+                    <span class="step-number">5</span>
+                    Confirm payment via HDFC/ICICI/SBI/Any Indian Bank UPI
+                </div>
+            </div>
+
+            <p class="note">
+                After payment, email us at hello@saffronkit.dev with:<br>
+                UPI transaction ID + subscriber name for account access
+            </p>
+        </div>
+
+        <a href="index.html" class="back-link">← Back to Checkout Page</a>
+    </div>
+</body>
+</html>
