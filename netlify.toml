@@ -1,7 +1,12 @@
 [build]
   command = "echo 'Static site - no build step needed'"
+  publish = "."
   base = ""
-  publish = "src"
+
+[[redirects]]
+  from = "/checkout/*"
+  to = "/checkout/:splat"
+  status = 200
 
 [[redirects]]
   from = "/*"

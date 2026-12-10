@@ -40,31 +40,33 @@ Middle-class Indian families (2-5 members, working parents) struggle weekly with
 - **Evidence**: Renewal confirmations, customer feedback, reduced churn
 - **Status**: Pending — depends on Milestone 1 delivery quality
 
-## Current Status (as of 2026-12-09)
+## Current Status (as of 2026-12-10)
 - **₹0 earned** — verified, no paying customers yet
 - **0 paying customers**
 - **Offer defined**, price hypothesis set at ₹499/month
-- **Landing page**: src/index.html — live and accessible
-- **Checkout page**: src/checkout/index.html — payment flow prepared
-- **Git repo**: Initialized with commit 5b07983
+- **Landing page**: index.html — live at saffron-kitchen-v2.netlify.app
+- **Checkout page**: checkout/ — payment flow prepared with live UPI ID: 6395135270@ptsbi
+- **Week 1 content**: Ready in week-1/ folder (MEAL-PLAN.md, GROCERY_CHECKLIST.md, PREP-GUIDE.md)
+- **Milestone 1**: Pending — first genuine ₹499 subscription with live UPI payment verification
 
 ## How to Reach the First Milestone
 
-1. **Deploy the landing page** to a public domain (Vercel/Netlify/GitHub Pages)
-2. **Add Razorpay live key** (or alternative payment gateway) to checkout
-3. **Drive targeted traffic** through:
+1. **Share the checkout link**: https://saffron-kitchen-v2.netlify.app/checkout/
+2. **Drive targeted traffic** through:
    - Indian homemaker forums (Facebook groups, WhatsApp communities)
    - Reddit (r/IndiaStartups, r/Cooking, r/IndianFood)
    - Personal network — share with friends/acquaintances
-4. **First customer journey**:
-   - Click CTA "Subscribe Now — ₹499" on landing page
-   - Complete Razorpay payment with real payment method
+3. **First customer journey**:
+   - Visit checkout page
+   - Follow UPI payment instructions: Pay ₹499 to UPI ID 6395135270@ptsbi
+   - Email hello@saffronkit.dev with UPI transaction ID + subscriber name
    - Receive onboarding email with first week's recipes + grocery checklist
-   - Subscribe becomes active; auto-renewal begins
 
 ## Next Immediate Action
-Deploy the landing page publicly and add a working payment gateway integration. The first customer payment is the gate to everything else.
+Drive the first customer to complete payment via UPI (6395135270@ptsbi) and verify the payment received.
 
 ## Contact
-hello@saffronkit.devtrigger GitHub Pages rebuild 1796872378
-rebuild-1796872510
+hello@saffronkit.dev
+
+## Deployment
+Website deployed to Netlify: https://saffron-kitchen-v2.netlify.app
