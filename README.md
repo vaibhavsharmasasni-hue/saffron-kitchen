@@ -44,14 +44,14 @@ Middle-class Indian families (2-5 members, working parents) struggle weekly with
 - **₹0 earned** — verified, no paying customers yet
 - **0 paying customers**
 - **Offer defined**, price hypothesis set at ₹499/month
-- **Landing page**: index.html — live at saffron-kitchen-v2.netlify.app
+- **Landing page**: index.html — live at https://vaibhavsharmasasni-hue.github.io/saffron-kitchen/
 - **Checkout page**: checkout/ — payment flow prepared with live UPI ID: 6395135270@ptsbi
 - **Week 1 content**: Ready in week-1/ folder (MEAL-PLAN.md, GROCERY_CHECKLIST.md, PREP-GUIDE.md)
 - **Milestone 1**: Pending — first genuine ₹499 subscription with live UPI payment verification
 
 ## How to Reach the First Milestone
 
-1. **Share the checkout link**: https://saffron-kitchen-v2.netlify.app/checkout/
+1. **Share the checkout link**: https://vaibhavsharmasasni-hue.github.io/saffron-kitchen/checkout/index.html
 2. **Drive targeted traffic** through:
    - Indian homemaker forums (Facebook groups, WhatsApp communities)
    - Reddit (r/IndiaStartups, r/Cooking, r/IndianFood)
@@ -69,4 +69,4 @@ Drive the first customer to complete payment via UPI (6395135270@ptsbi) and veri
 hello@saffronkit.dev
 
 ## Deployment
-Website deployed to Netlify: https://saffron-kitchen-v2.netlify.app
+Website deployed to GitHub Pages: https://vaibhavsharmasasni-hue.github.io/saffron-kitchen/
