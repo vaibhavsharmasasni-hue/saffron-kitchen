@@ -46,9 +46,9 @@
         .buy-now-btn:hover { transform: translateY(-2px); }
         .buy-now-btn:disabled { opacity: 0.6; transform: none; }
         .note { font-size: 0.85rem; color: #666; margin-top: 12px; text-align: center; }
-        .price-breakdown { background: white; padding: 20px; border-radius: 8; margin: 20px 0; }
+        .price-breakdown { background: white; padding: 20px; border-radius: 8px; margin: 20px 0; }
         .price-row { display: flex; justify-content: space-between; margin: 8px 0; font-size: 0.9rem; }
-        .razorpay-disclosure {
+        .test-warning {
             background: #fff3cd;
             border: 1px solid #ffe881;
             border-radius: 8px;
@@ -57,16 +57,34 @@
             font-size: 0.85rem;
             color: #856404;
         }
+        .real-payment-cta {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background: #28a745;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            margin: 15px 0;
+            text-decoration: none;
+        }
+        .real-payment-cta:hover { background: #218838; }
+        .payment-options { margin: 30px 0; }
+        .option-title { font-weight: bold; margin-bottom: 10px; color: #333; }
+        .option-desc { color: #666; font-size: 0.9rem; margin-bottom: 15px; }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Saffron Kitchen</h1>
 
-        <p class="razorpay-disclosure">
-            ⚠ Payment processed via Razorpay. Test mode disclosure: This uses Razorpay's test environment.
-            For live payments, an Indian merchant account is required. ₹499/month subscription fee applies.
-        </p>
+        <div class="test-warning">
+            ⚠ <strong>Important Notice:</strong> This checkout page currently uses Razorpay's test environment.<br>
+            <strong>For live ₹499/month subscription, an Indian merchant account is required.</strong><br>
+            After KYC approval, switch to live key <code>rzp_live_xxx</code> for real payments.
+        </div>
 
         <div class="card">
             <div class="plan-name">Monthly Meal Planning Subscription</div>
@@ -87,14 +105,24 @@
                 <div class="price-row"><span>Per day</span><span>₹18</span></div>
             </div>
 
+            <div class="payment-options">
+                <div class="option-title">Payment Options (After Live Setup)</div>
+                <div class="option-desc">
+                    1. UPI: Share UPI ID for ₹499 payment<br>
+                    2. Paytm/Google Pay: QR code transfer<br>
+                    3. Bank Transfer: Details upon request
+                </div>
+                <a href="upi.html" class="real-payment-cta">Pay via UPI (₹499) — Share UPI ID</a>
+            </div>
+
             <button class="buy-now-btn" onclick="initiatePayment()">
-                Subscribe Now — ₹499
+                Test Checkout (Razorpay Sandbox)
             </button>
-            <p class="note">⚠ First payment will be ₹499. Subscription auto-renews monthly. Cancel anytime from your account.</p>
+            <p class="note">⚠ This is test mode. No real payment processed. ₹0 actual revenue.</p>
         </div>
 
         <div class="status pending" id="payment-status">
-            Click "Subscribe Now" to begin payment
+            Click "Test Checkout" to verify the flow (no real money)
         </div>
     </div>
 
@@ -102,40 +130,42 @@
         function initiatePayment() {
             const statusEl = document.getElementById('payment-status');
             statusEl.className = 'status pending';
-            statusEl.textContent = 'Loading Razorpay...';
+            statusEl.textContent = 'Loading Razorpay Sandbox...';
 
-            // Load Razorpay
             loadRazorpay().then(() => {
                 const options = {
-                    key: 'rzp_test_5fZTehMq5mLQ8N', // Razorpay test key
+                    key: 'rzp_test_5fZTehMq5mLQ8N',
                     order_id: 'order_' + Date.now(),
                     name: 'Saffron Kitchen',
-                    description: 'Monthly Meal Planning Subscription',
-                    amount: 49900, // ₹499 in paise
+                    description: 'Monthly Meal Planning Subscription - TEST MODE',
+                    amount: 49900,
                     currency: 'INR',
                     theme: {
                         color: '#ff6b35'
                     },
                     handler: function(response) {
-                        // Payment successful in test mode
                         statusEl.className = 'status success';
-                        statusEl.textContent = 'Test payment completed! (No real money processed - test mode only)';
+                        statusEl.textContent = 'TEST PAYMENT COMPLETED (₹0 actual revenue)';
 
-                        // Save test completion
                         localStorage.setItem('saffronkit_test_completed', 'true');
                         localStorage.setItem('saffronkit_subscription', 'active');
                         localStorage.setItem('saffronkit_payment_date', new Date().toISOString());
 
-                        // Show result
                         setTimeout(() => {
-                            alert('Payment processed via Razorpay test mode.\n\n'
-                                + 'Amount: ₹499\n'
+                            alert('TEST PAYMENT COMPLETED\n\n'
+                                + 'Amount shown: ₹499\n'
                                 + 'Order ID: ' + response.razorpay_order_id + '\n'
                                 + 'Payment ID: ' + response.razorpay_payment_id + '\n\n'
-                                + 'Important: This is test mode. No real money was processed.\n'
-                                + 'To accept real payments, configure a live Razorpay key with Indian merchant onboarding.');
-                            window.location.href = '/success.html';
-                        }, 500);
+                                + '==========================================\n'
+                                + 'IMPORTANT: This is TEST MODE\n'
+                                + 'Actual revenue: ₹0\n'
+                                + 'No real money was processed\n'
+                                + '==========================================\n\n'
+                                + 'To accept real ₹499 subscriptions:\n'
+                                + '1. Sign up at dashboard.razorpay.com\n'
+                                + '2. Complete Indian merchant KYC\n'
+                                + '3. Replace key with: rzp_live_xxx');
+                        }, 1000);
                     }
                 };
 
@@ -145,7 +175,7 @@
                 statusEl.className = 'status error';
                 statusEl.textContent = 'Payment gateway error. Please try again.';
                 console.error(e);
-                alert('Failed to load Razorpay. Please ensure you have an internet connection and try again.');
+                alert('Failed to load Razorpay. Please ensure you have an internet connection.');
             });
         }
 
