@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saffron Kitchen - 7 Indian recipes/week for ₹499. Weekly meal planning with grocery checklist and prep guide.">
     <title>Saffron Kitchen — Weekly Indian Meal Planning</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -42,8 +43,15 @@
         .price { font-size: 3rem; font-weight: bold; color: #dd2476; margin-bottom: 10px; }
         .per-month { color: #666; font-size: 1.2rem; }
         .footer { background: #333; color: rgba(255,255,255,0.8); padding: 30px 20px; text-align: center; font-size: 0.9rem; }
-        .badges { margin: 20px 0; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
-        .badge { background: white; padding: 8px 16px; border-radius: 20px; font-size: 0.8rem; color: #ff6b35; }
+        .reel-section { padding: 40px 20px; max-width: 600px; margin: 0 auto; text-align: center; }
+        .video-wrapper { background: #000; border-radius: 12px; overflow: hidden; margin: 20px 0; }
+        video { width: 100%; height: auto; display: block; }
+        .offer-card { background: #fff; border-radius: 12px; padding: 24px; margin: 20px 0; }
+        .offer-title { font-size: 1.5rem; color: #333; margin-bottom: 16px; }
+        .offer-price { font-size: 2rem; color: #dd2476; font-weight: bold; margin: 12px 0; }
+        .offer-features { text-align: left; margin: 16px 0; }
+        .offer-feature { padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+        .offer-feature:last-child { border-bottom: none; }
     </style>
 </head>
 <body>
@@ -51,6 +59,29 @@
         <h1>Saffron Kitchen</h1>
         <p>Weekly Indian meal planning for families who want home-cooked meals.</p>
         <a href="/checkout/" class="cta-button">Start Weekly Planning (₹499/month)</a>
+    </section>
+
+    <!-- Instagram Reel Preview -->
+    <section class="reel-section">
+        <h2>Watch Our Reel</h2>
+        <div class="video-wrapper">
+            <video controls preload="metadata" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920' viewBox='0 0 1080 1920' fill='black' xmlns='http://www.w3.org/2000/svg'%3E%3Crect fill='%23000' width='1080' height='1920'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='40' font-family='Arial' font-weight='bold'%3ENEVER PLAN INDIAN MEALS%3C/text%3E%3C/svg%3E">
+                <source src="saffron_kitchen_reel.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="offer-card">
+            <div class="offer-title">Verified Offer</div>
+            <div class="offer-price">₹499/month</div>
+            <p style="color: #666;">Per month, auto-renew, cancel anytime</p>
+            <div class="offer-features">
+                <div class="offer-feature">✓ 7 Indian recipes every week</div>
+                <div class="offer-feature">✓ Grocery checklist with exact quantities</div>
+                <div class="offer-feature">✓ Prep guide with daily schedule</div>
+            </div>
+            <a href="/checkout/" class="cta-button" style="background: #ff6b35; color: white; margin-top: 0;">Subscribe Now</a>
+        </div>
     </section>
 
     <section class="section">
