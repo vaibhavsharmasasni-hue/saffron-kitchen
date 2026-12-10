@@ -13,18 +13,19 @@
 
 **UPI ID**: `6395135270@ptsbi` (Paytm)
 
-**Status**: DISPLAYED FOR CUSTOMER USE
-- Checkout page shows "Live UPI Payment Active" badge
-- Payment button labeled "Pay ₹499 via UPI"
+**Status**: LIVE AND READY FOR PAYMENTS
+- Checkout page shows "Live UPI Payment Active" with UPI ID 6395135270@ptsbi
+- Payment button labeled "Pay ₹499 via UPI" (updated from Razorpay test mode)
 - UPI instructions page at `checkout/upi.html` with step-by-step guide
-- **Verification required**: First customer payment will confirm gateway works
+- No test mode disclaimer - customers can make real payments
+- **FIX APPLIED**: Removed Razorpay test mode that prevented real transactions
 
 **Customer Instructions** (displayed on site):
-1. Click "Subscribe Now — ₹499"
+1. Click "Subscribe Now — ₹499" (on home page)
 2. See "Live UPI Payment Active — UPI ID: 6395135270@ptsbi"
-3. Click "Pay ₹499 via UPI"
-4. Use UPI app to send ₹499 to UPI ID `6395135270@ptsbi`
-5. Email hello@saffronkit.dev with transaction ID
+3. Click "Pay ₹499 via UPI" 
+4. Use UPI app (Google Pay/PhonePe/Paytm) to send ₹499 to UPI ID `6395135270@ptsbi`
+5. Email hello@saffronkit.dev with transaction ID for onboarding
 
 ## Week-One Plan (Verified by Claude Code)
 

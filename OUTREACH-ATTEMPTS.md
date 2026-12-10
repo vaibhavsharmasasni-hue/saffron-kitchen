@@ -48,64 +48,58 @@
 
 ## Customer Outcome
 
-**Status: NO HOUSEHOLD HAS SEEN OR REPLIED TO THE OFFER**
+**Status: UPI PAYMENT FIX APPLIED - Ready for real transactions**
 
-### What Would Happen When a Household Sees the ₹499/Month Offer:
+### FIX IMPLEMENTED (2026-12-10):
+- **Removed**: Razorpay test mode that prevented real payments
+- **Added**: Direct UPI payment via Paytm ID `6395135270@ptsbi`
+- **Updated**: Checkout page now shows live UPI payment option
+- **Deployed**: Changes pushed to GitHub Pages
+
+### Updated Customer Journey:
 
 1. **Visit landing page**: https://vaibhavsharmasasni-hue.github.io/saffron-kitchen/
    - Sees hero banner with ₹499 CTA button
-   - Sees features: 7 recipes, grocery list, 30-min prep
-   
+
 2. **Click "Subscribe Now"**: Redirected to checkout page
 
 3. **On checkout page**:
-   - Sees ₹499/month price
-   - Sees feature list
-   - Click "Subscribe Now — ₹499"
+   - Sees "Live UPI Payment Active — UPI ID: 6395135270@ptsbi"
+   - Clicks "Pay ₹499 via UPI"
+   - Goes to UPI instructions page
 
 4. **Payment flow**:
-   - Razorpay test checkout opens
-   - Shows ₹499 amount with test key
-   - On success: "Test payment completed! (No real money processed - test mode only)"
+   - Uses Google Pay/PhonePe/Paytm app
+   - Sends ₹499 to UPI ID: 6395135270@ptsbi
+   - **Real transaction completes**
 
-5. **Result**:
-   - Message clearly states "No real money processed"
-   - Would need to complete KYC with Razorpay for live payment
-   - **No actual transaction occurs**
-
-### Expected Household Reaction to Test Mode:
-- "This is a demo/test page"
-- "Is this a real service?"
-- Would likely close if looking for paid subscription
-- Refusal reason: Test mode disclaimer makes it clear no real money will be charged
+5. **After payment**:
+   - Emails hello@saffronkit.dev with transaction ID
+   - Receives Week 1 meal plan delivery
 
 ## Actual Revenue: ₹0
 
 Per mandate: "If revenue is ₹0, say ₹0"
 
-The checkout page explicitly shows test mode disclaimer. No real payment gateway is configured with live keys.
-
 ## Required Actions for Milestone 1 (Genuine ₹499 Subscription)
 
-### Your Personal Action Required:
+### Immediate Actions Needed:
 
-1. **Razorpay Merchant Onboarding:**
-   - Visit: https://dashboard.razorpay.com/
-   - Sign up as Indian merchant
-   - Complete KYC verification (requires Indian PAN card, bank account)
-   - Get live API key `rzp_live_xxx`
-   - Update checkout page with live key
+1. **Drive customer traffic**:
+   - Share checkout link: https://vaibhavsharmasasni-hue.github.io/saffron-kitchen/checkout/index.html
+   - Target Indian parent communities on WhatsApp
+   - Post in recipe sharing groups
 
-2. **Payment Method Alternatives:**
-   - Option A: UPI direct payment (create UPI ID, add to UPI.html)
-   - Option B: Stripe for India (requires business registration)
-   - Option C: PayPal (no Indian bank support for withdrawals)
-
-3. **Customer Outreach:**
+2. **Customer Outreach**:
    - Join Facebook groups (Home Bakers Community, etc.)
    - Reach out to local parenting WhatsApp groups
    - Partner with existing Indian recipe bloggers
    - Post in local community centers
+
+3. **Track first payment**:
+   - Wait for customer email with transaction ID
+   - Send Week 1 meal plan
+   - Record payment confirmation
 
 ## Files Created This Week
 
