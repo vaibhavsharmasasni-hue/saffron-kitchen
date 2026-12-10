@@ -66,4 +66,4 @@ Middle-class Indian families (2-5 members, working parents) struggle weekly with
 Deploy the landing page publicly and add a working payment gateway integration. The first customer payment is the gate to everything else.
 
 ## Contact
-hello@saffronkit.dev
+hello@saffronkit.devtrigger GitHub Pages rebuild 1796872378
